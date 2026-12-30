@@ -1,4 +1,6 @@
-#📂 File Explorer
+<div align="center"
+
+# 📂 File Explorer
 
 ### 📁 A Modern Desktop File Manager Built with Python, Tkinter & Pillow
 
@@ -6,6 +8,7 @@
 
 The application is designed to provide a smooth and visually appealing file browsing experience while maintaining reliable interaction with the real filesystem.
 
+</div>
 ---
 
 ## 📸 Project Overview
